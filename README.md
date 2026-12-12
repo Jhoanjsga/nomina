@@ -1,5 +1,3 @@
-# Nomina Savio Abogados
-Proyecto Integrador - Cotecnova
 ## Que se necesita instalar
 - XAMPP (con PHP 8.3 o mayor)
 - Composer
