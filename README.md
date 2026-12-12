@@ -6,7 +6,7 @@
 2. Abrir XAMPP y darle Start a MySQL
 3. En phpMyAdmin crear una base de datos llamada `nomina_savio`
 4. Verificar que el archivo .env este en la raiz del proyecto, sin el no funciona
-Importante: el proyecto esta configurado con MySQL en el puerto 3307. Si en su XAMPP MySQL corre en otro puerto (por defecto es 3306), cambiar `DB_PORT` en el `.env` por ese puerto
+Importante: el proyecto esta configurado con MySQL en el puerto 3307. Si en su XAMPP MySQL corre en otro puerto (por defecto es 3306), cambiar `DB_PORT" en el `.env` por ese puerto
 5. Abrir una terminal en la carpeta del proyecto y correr:
 composer install
 php artisan migrate --seed
